@@ -1,0 +1,13 @@
+// Fictional company and content only.
+export const SEED = [
+  { title: 'Welcome to Harbor & Pine', body: 'This guide covers your first week: laptop pickup, account setup, and who to ask for help. Your buddy will meet you on day one to walk through the office and the team channels.', tags: ['onboarding', 'people'], status: 'published' },
+  { title: 'Submitting an expense report', body: 'Photograph each receipt and add it to the expense form within 30 days. Meals are capped at 25 per person, and travel needs approval from your manager before booking.', tags: ['finance', 'expenses'], status: 'published' },
+  { title: 'Connecting to the office VPN', body: 'Install the VPN client from the software portal, sign in with your work account, and choose the nearest region. If the connection drops, restart the client before contacting support.', tags: ['it', 'security'], status: 'published' },
+  { title: 'Password and device security basics', body: 'Use a password manager, turn on two-factor sign-in, and lock your screen when you step away. Report lost devices to the IT desk straight away so they can be disabled.', tags: ['security', 'it'], status: 'published' },
+  { title: 'Customer returns and refunds', body: 'Customers can return unused items within 30 days. Log the return in the order tool, attach the courier slip, and issue the refund once the parcel is scanned at the warehouse.', tags: ['support', 'returns'], status: 'published' },
+  { title: 'Requesting time off', body: 'Submit leave requests at least two weeks ahead through the people portal. Your manager approves or suggests new dates, and approved leave appears on the shared team calendar.', tags: ['people', 'leave'], status: 'published' },
+  { title: 'Shipping cut-off times', body: 'Orders placed before 2 pm are packed the same day, and later orders ship the next working day. Peak weeks may extend this by a day, so check the notice board.', tags: ['support', 'shipping'], status: 'published' },
+  { title: 'Writing a good support reply', body: 'Open with the answer, then give the steps, then offer a next action. Keep a friendly tone, avoid jargon, and link to the matching knowledge base article.', tags: ['support', 'writing'], status: 'published' },
+  { title: 'Draft: new remote work policy', body: 'This draft describes core hours, home office allowances, and how teams agree on in-person days. It is awaiting review from the people team and is not final.', tags: ['people', 'policy'], status: 'draft' },
+  { title: 'Draft: quarterly security review checklist', body: 'A checklist for the quarterly review covering access lists, device inventory, and backup tests. Still being edited by the IT team before publishing.', tags: ['it', 'security'], status: 'draft' },
+];
